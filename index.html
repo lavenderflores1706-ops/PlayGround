@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover" />
+  <title>Fortfall — Battle Arena</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="lobby" class="screen active">
+    <header class="topbar">
+      <div class="brand"><b>FORT</b><i>FALL</i><span>SEASON 01</span></div>
+      <div class="top-actions">
+        <button class="icon-btn" id="shopBtn" aria-label="Store">▣</button>
+        <button class="icon-btn" id="soundBtn" aria-label="Sound">◉</button>
+        <button class="profile"><span class="level">27</span><b>PLAYER</b></button>
+      </div>
+    </header>
+
+    <main class="lobby-main">
+      <section class="hero">
+        <div class="hero-sky"></div>
+        <div class="city">
+          <div class="tower t1"></div><div class="tower t2"></div><div class="tower t3"></div>
+          <div class="tower t4"></div><div class="tower t5"></div>
+        </div>
+        <div class="character">
+          <div class="cape"></div><div class="head"><i></i></div><div class="torso"></div>
+          <div class="arm left"></div><div class="arm right"></div>
+          <div class="leg left"></div><div class="leg right"></div>
+          <div class="rifle"></div>
+        </div>
+        <div class="pet"><div class="pet-head"></div></div>
+        <div class="season-card"><small>SEASON 01</small><b>NEUE EVENT-KARTE</b></div>
+      </section>
+
+      <aside class="side-panel">
+        <button class="mode-card" id="modeCard">
+          <div><small>SPIELMODUS</small><strong>SOLO · DUELL</strong></div><span>›</span>
+        </button>
+        <div class="party-row"><span>PARTY</span><div class="party-slots"><b>YOU</b><i>+</i><i>+</i><i>+</i></div></div>
+      </aside>
+    </main>
+
+    <footer class="lobby-footer">
+      <nav><button class="nav active">🛡<span>LOBBY</span></button><button class="nav">⚔<span>WAFFEN</span></button><button class="nav" id="lockerBtn">◉<span>LOCKER</span></button><button class="nav">≡<span>QUETS</span></button></nav>
+      <button id="playBtn" class="play-btn"><span>SPIELEN</span><small>SOLO · DUELL</small></button>
+    </footer>
+
+    <div id="queue" class="queue hidden">
+      <div class="queue-ring"><i></i></div>
+      <strong>WARTERAUM</strong><small>Spieler werden gesucht...</small>
+      <div class="bot-count"><b id="countdown">5</b><span>SEK</span></div>
+    </div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div class="match-info"><div id="alive">28</div><small>ÜBERLEBENDE</small></div>
+    <div class="storm"><small>STURM SCHWINDET</small><b id="stormTimer">01:30</b></div>
+    <div id="crosshair"></div>
+    <div id="hitmarker"></div>
+    <div class="health"><span id="healthFill"></span><b id="healthText">100</b></div>
+    <div class="shield"><span></span><b>50</b></div>
+    <div class="ammo"><b id="ammo">30</b><span>/ 120</span></div>
+    <div class="weapon"><small id="weaponName">VX-7</small><div class="gun-icon">▰▬</div></div>
+    <div id="killfeed"></div>
+
+    <div class="joystick" id="moveStick"><div id="moveKnob"></div></div>
+    <div class="look-zone" id="lookZone"></div>
+    <button class="touch sprint" id="sprintBtn">SPRINT</button>
+    <button class="touch slide" id="slideBtn">SLIDE</button>
+    <button class="touch fire" id="fireBtn">◎</button>
+    <button class="touch aim" id="aimBtn">＋</button>
+    <button class="touch jump" id="jumpBtn">↑</button>
+    <button class="touch grenade" id="grenadeBtn">●</button>
+  </div>
+
+  <div id="locker" class="modal hidden"><div class="modal-card"><button class="close">×</button><small>LOCKER</small><h2>Charakter wählen</h2><div class="skins"><button class="skin active" data-skin="cyan">◆<span>CYAN</span></button><button class="skin" data-skin="orange">◆<span>EMBER</span></button><button class="skin" data-skin="violet">◆<span>VOID</span></button></div></div></div>
+
+  <div id="result" class="screen"><div class="result-card"><small>MATCH ENDE</small><h1 id="resultTitle">SIEG!</h1><div class="rank"><span id="resultRank">#1</span></div><p id="resultText">28 Eliminierungen · 1 Platz</p><button id="againBtn" class="play-btn"><span>ZURÜCK</span></button></div></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
