@@ -4,3 +4,33 @@
 #hud .weapon-slots{position:absolute;left:50%;bottom:67px;transform:translateX(-50%);display:flex;gap:5px;pointer-events:auto}.weapon-slot{width:58px;height:46px;background:#091522aa;border:1px solid #ffffff35;display:flex;flex-direction:column;align-items:center;justify-content:center}.weapon-slot b{font-size:8px;color:#bac9d4}.weapon-slot span{font-size:9px;font-weight:800}.weapon-slot.active{border-color:var(--lime);background:#1e3322aa;box-shadow:0 0 12px #bcf51d33}
 @media(max-width:800px){.side-panel{right:8px;top:8px;width:190px}.party-row{display:none}.character{transform:translateX(-50%) scale(.78);transform-origin:bottom}.pet{left:calc(50% + 120px);transform:scale(.75)}.city{left:-10%;right:28%}.season-card{left:8px;bottom:10px}.lobby-footer nav{left:4px}.nav{width:52px}.play-btn{width:170px;height:58px}.lobby-footer{height:72px}.topbar{height:58px}.lobby-main{inset:58px 0 72px}.profile{width:42px}.profile b{display:none}.joystick{width:112px;height:112px;left:18px;bottom:28px}#moveKnob{left:27px;top:27px}.health,.shield{width:180px}.sprint{left:138px;bottom:122px}.slide{left:18px;bottom:150px}.fire{right:18px;bottom:42px}.aim{right:112px;bottom:135px}.jump{right:130px;bottom:24px}.grenade{right:194px;bottom:100px}.weapon{bottom:54px}.ammo{bottom:88px}}
 @media(max-height:520px){.character{transform:translateX(-50%) scale(.72);transform-origin:bottom}.pet{display:none}.topbar{height:52px}.lobby-main{inset:52px 0 64px}.lobby-footer{height:64px}.play-btn{height:52px}.nav{height:48px}}
+
+/* Real-3D arena: roomy landscape controls */
+#game{background:#77a8d5}
+@media (orientation:landscape){
+  #hud .match-info{left:max(22px,env(safe-area-inset-left));top:12px}
+  #hud .storm{right:max(22px,env(safe-area-inset-right));top:12px}
+  #hud .joystick{left:max(30px,env(safe-area-inset-left));bottom:30px;width:150px;height:150px}
+  #moveKnob{width:68px;height:68px;left:39px;top:39px}
+  #hud .sprint{left:max(190px,calc(env(safe-area-inset-left) + 190px));bottom:145px;width:66px;height:66px;font-size:10px}
+  #hud .slide{left:max(32px,env(safe-area-inset-left));bottom:198px;width:58px;height:58px;font-size:9px}
+  #hud .fire{right:max(34px,env(safe-area-inset-right));bottom:38px;width:92px;height:92px;font-size:30px}
+  #hud .aim{right:max(138px,calc(env(safe-area-inset-right) + 138px));bottom:142px;width:68px;height:68px;font-size:24px}
+  #hud .jump{right:max(136px,calc(env(safe-area-inset-right) + 136px));bottom:30px;width:76px;height:76px;font-size:25px}
+  #hud .grenade{right:max(224px,calc(env(safe-area-inset-right) + 224px));bottom:96px;width:64px;height:64px;font-size:17px}
+  #hud .weapon-slots{bottom:18px;gap:10px}
+  #hud .weapon-slot{width:72px;height:52px}
+  #hud .health{bottom:18px;width:220px}
+  #hud .shield{bottom:38px;width:220px}
+  #hud .ammo{right:max(145px,calc(env(safe-area-inset-right) + 145px));bottom:118px}
+  #hud .weapon{right:max(145px,calc(env(safe-area-inset-right) + 145px));bottom:78px}
+  #hud .look-zone{width:55%;height:74%}
+}
+@media (orientation:portrait){
+  #rotateNotice{display:grid}
+}
+@media (orientation:landscape) and (max-height:430px){
+  #hud .joystick{width:132px;height:132px;bottom:20px}#moveKnob{width:60px;height:60px;left:34px;top:34px}
+  #hud .fire{width:82px;height:82px;bottom:24px}#hud .sprint{bottom:128px}#hud .slide{bottom:170px}
+  #hud .weapon-slots{bottom:8px}#hud .health{bottom:10px}#hud .shield{bottom:30px}
+}
