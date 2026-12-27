@@ -62,10 +62,16 @@
     <div id="crosshair"></div>
     <div id="hitmarker"></div>
     <div class="health"><span id="healthFill"></span><b id="healthText">100</b></div>
-    <div class="shield"><span></span><b>50</b></div>
-    <div class="ammo"><b id="ammo">30</b><span>/ 120</span></div>
+    <div class="shield"><span id="shieldFill"></span><b id="shieldText">50</b></div>
+    <div class="ammo"><b id="ammo">30</b><span>/ <i id="reserve">120</i></span></div>
     <div class="weapon"><small id="weaponName">VX-7</small><div class="gun-icon">▰▬</div></div>
     <div id="killfeed"></div>
+    <div class="weapon-slots" aria-label="Waffen">
+      <button class="weapon-slot active" data-slot="0"><b>1</b><span>VX-7</span></button>
+      <button class="weapon-slot" data-slot="1"><b>2</b><span>PULSAR</span></button>
+      <button class="weapon-slot" data-slot="2"><b>3</b><span>KRAIT</span></button>
+      <button class="weapon-slot" data-slot="3"><b>4</b><span>ORION</span></button>
+    </div>
 
     <div class="joystick" id="moveStick"><div id="moveKnob"></div></div>
     <div class="look-zone" id="lookZone"></div>
